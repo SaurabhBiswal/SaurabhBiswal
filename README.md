@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-I am a Software Engineer and Full Stack Developer graduated from VIT Vellore with a degree in Electronics and Communication Engineering. I specialize in building robust backend architectures and highly responsive web applications.
+I am a (Software Engineer and Full Stack Developer) Aspirant  graduated from VIT Vellore with a degree in Electronics and Communication Engineering. I specialize in building robust backend architectures and highly responsive web applications.
 
 * 🚀 **Core Focus:** Building modern full-stack web applications using the MERN stack (MongoDB, Express, React, Node.js) and Java Spring Boot.
 * 🛠️ **Problem Solving:** Solved over 400+ problems on competitive programming platforms, focusing on Data Structures and Algorithms.
